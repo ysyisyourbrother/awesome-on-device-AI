@@ -125,7 +125,7 @@ A curated list of awesome projects and papers for AI on ___Mobile/IoT/Edge___ de
 
 ### 2. Audio
 - FluidAudio: Local audio AI SDK for Apple platforms with ASR, speaker diarization, VAD, and TTS. Optimized for Apple Neural Engine. by FluidInference. [[code](https://github.com/FluidInference/FluidAudio)]
-- Pronunciada: On-device pronunciation assessment for language learners in 10 languages, with scores for each sound, word and sentence; runs on CPU with ONNX Runtime and a 71 MB model. by Bill Sun. [[code](https://github.com/moglearn/pronunciada)]
+- Pronunciada: On-device pronunciation assessment for language learners in 10 languages, with scores for each sound, word and sentence; runs on CPU with ONNX Runtime and a 52 MB model. by Bill Sun. [[code](https://github.com/moglearn/pronunciada)]
 
 ### 3. Mobile LLM Apps
 - Airgap: Open-source React Native framework for on-device, offline-first customer support chatbots. Runs Gemma 4 E2B locally via llama.rn (the React Native binding of llama.cpp). Seven industry templates (telco, retail, healthcare, banking, education, insurance, airlines) ship in the repo. by Xavier Puspus. [[code](https://github.com/xmpuspus/airgap)]
