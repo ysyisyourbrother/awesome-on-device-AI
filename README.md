@@ -128,6 +128,7 @@ A curated list of awesome projects and papers for AI on ___Mobile/IoT/Edge___ de
 
 ### 3. Mobile LLM Apps
 - Airgap: Open-source React Native framework for on-device, offline-first customer support chatbots. Runs Gemma 4 E2B locally via llama.rn (the React Native binding of llama.cpp). Seven industry templates (telco, retail, healthcare, banking, education, insurance, airlines) ship in the repo. by Xavier Puspus. [[code](https://github.com/xmpuspus/airgap)]
+- Off Grid AI Mobile: iPhone and Android app that runs GGUF LLM chat, vision, Whisper speech-to-text and Stable Diffusion image generation on-device, with GPU/NPU acceleration and no account. by Off Grid AI. [[code](https://github.com/off-grid-ai/OGAM)]
 
 ## Contribute
 
