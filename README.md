@@ -125,6 +125,7 @@ A curated list of awesome projects and papers for AI on ___Mobile/IoT/Edge___ de
 
 ### 2. Audio
 - FluidAudio: Local audio AI SDK for Apple platforms with ASR, speaker diarization, VAD, and TTS. Optimized for Apple Neural Engine. by FluidInference. [[code](https://github.com/FluidInference/FluidAudio)]
+- Rush-Omni-2B: 100% Apache-2.0 full-duplex Audio+Vision+Text 2B edge model running completely offline at 175ms TTFA on Apple Silicon MLX (VoiceBench Core-3 66.24%, OBQA-455 60.88%, VAB-765 47.55%, PT_diff == 0.0) with Fast-Head v10.2 acoustic barge-in. [[code](https://github.com/Shiyao-Huang/rush)] [[weights](https://huggingface.co/collections/swmt/rush-6b0ba4b69a8f4ab29e8cf9d5)]
 
 ### 3. Mobile LLM Apps
 - Airgap: Open-source React Native framework for on-device, offline-first customer support chatbots. Runs Gemma 4 E2B locally via llama.rn (the React Native binding of llama.cpp). Seven industry templates (telco, retail, healthcare, banking, education, insurance, airlines) ship in the repo. by Xavier Puspus. [[code](https://github.com/xmpuspus/airgap)]
