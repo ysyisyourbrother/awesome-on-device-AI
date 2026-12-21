@@ -129,6 +129,10 @@ A curated list of awesome projects and papers for AI on ___Mobile/IoT/Edge___ de
 ### 3. Mobile LLM Apps
 - Airgap: Open-source React Native framework for on-device, offline-first customer support chatbots. Runs Gemma 4 E2B locally via llama.rn (the React Native binding of llama.cpp). Seven industry templates (telco, retail, healthcare, banking, education, insurance, airlines) ship in the repo. by Xavier Puspus. [[code](https://github.com/xmpuspus/airgap)]
 
+### 4. Mobile Image Generation
+
+- roro-ondevice-anime: On-device anime generation for Snapdragon/Adreno (NCNN Vulkan + ONNX Runtime diffusion keyframes, procedural GLES animation), no server, Apache-2.0. by R1997h1a17. [code](https://github.com/R1997h1a17/roro-ondevice-anime)
+
 ## Contribute
 
 All contributions to this repository are welcome. Open an [issue](https://github.com/ysyisyourbrother/awesome-mlsys-mobile/issues) or send a [pull request](https://github.com/ysyisyourbrother/awesome-mlsys-mobile/pulls).
